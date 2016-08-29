@@ -1,0 +1,1 @@
+The Hacked Guitar was a project designed in the M3Lab in Calgary,AB for more information visit [m3lab.org](http://www.m3lab.org/)
