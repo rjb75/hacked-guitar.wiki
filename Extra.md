@@ -6,4 +6,4 @@ We initially used Conductive Tape as our conductive surface to attach the Breadb
 2. Add more sensors
 
 
-3. [Add/Edit Sounds](https://github.com/rjb75/hacked-guitar/wiki/Changing-the-Sounds/_edit)
+3. [Add/Edit Sounds](https://github.com/rjb75/hacked-guitar/wiki/Changing-the-Sounds)
