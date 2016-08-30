@@ -6,6 +6,7 @@ Arduino/Breadbox Unit:
 1. Cut three pieces of double sided tape that are equal to the length of your Arduino/Breadbox unit.
 
 2. Peel one side of each of the double sided tape and stick evenly on the back of your Arduino/Breadbox unit.
+
 <a href="http://imgur.com/9wXKKuq"><img src="http://i.imgur.com/9wXKKuqt.jpg" title="source: imgur.com" /></a>
 
 3. Now peel the other side of the double sided tape (which is now attached to your Arduino/Breadbox unit) and stick your unit onto the outside of your guitar.
