@@ -1,5 +1,5 @@
 # Breadboard
-Breadboards come with double sided tape on their bottom. Stick bread board to holder. [PUT IMAGE HERE] 
+Breadboards come with double sided tape on their bottom. Stick bread board to holder.
 Arduino’s come with 4 screw holes. Your holder comes with a set of screws that will be used to fasten the Arduino to it’s holder. 
 <br>
 <br>
